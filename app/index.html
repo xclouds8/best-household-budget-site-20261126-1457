@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DanaRumah — Anggaran Rumah Tangga Keluarga Pratama</title>
+<meta name="description" content="DanaRumah: kelola anggaran rumah tangga — dashboard bulanan, transaksi, anggaran per kategori, tagihan rutin, target tabungan, dan laporan tren. Semua data tersimpan di perangkat Anda.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard">
+    <span class="brand-mark">Rp</span>
+    <span><span class="brand-name">DanaRumah</span><br>
+    <span class="brand-tag">Anggaran rumah tangga, rapi setiap bulan</span></span>
+  </a>
+  <span class="household-chip" id="month-label">November 2026</span>
+</header>
+<nav class="nav" aria-label="Navigasi utama">
+  <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+  <div class="nav-links" id="nav-links">
+  <a href="#/dashboard">Dashboard</a>
+  <a href="#/transaksi">Transaksi</a>
+  <a href="#/anggaran">Anggaran</a>
+  <a href="#/target">Target Tabungan</a>
+  <a href="#/laporan">Laporan</a>
+  </div>
+</nav>
+<main class="wrap" id="app">
+  <noscript><p>DanaRumah butuh JavaScript aktif untuk menampilkan dashboard, transaksi, dan grafik. Aktifkan JavaScript lalu muat ulang halaman ini.</p></noscript>
+</main>
+<footer class="footer">
+  <p>DanaRumah — anggaran Keluarga Pratama, Bandung. Data contoh November 2026 tersimpan di perangkat Anda (localStorage) dan tidak dikirim ke mana pun.</p>
+  <p><a href="#/dashboard">Dashboard</a> · <a href="#/transaksi">Transaksi</a> · <a href="#/anggaran">Anggaran</a> · <a href="#/target">Target Tabungan</a> · <a href="#/laporan">Laporan</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
